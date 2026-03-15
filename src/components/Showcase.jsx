@@ -12,7 +12,7 @@ const Showcase = () => {
         if(!isTablet) {
             const timeline = gsap.timeline({
                 scrollTrigger: {
-                    trigger: 'showacase',
+                    trigger: '#showcase', // hdi khas tchaaaaaaaaaaaaaaaaaaaaaaf
                     start: 'top top',
                     end: 'bottom top',
                     scrub: true,
