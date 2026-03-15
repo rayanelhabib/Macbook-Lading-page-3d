@@ -3,7 +3,7 @@ import { useMediaQuery } from "react-responsive"
 import gsap from "gsap"
 
 
-const ShowCase = () => {
+const Showcase = () => {
     const isTablet = useMediaQuery({ query: '(max-width: 1024px)' });
     //const isMobile = useMediaQuery({ query: '(max-width: 640px)' });
     
@@ -77,4 +77,4 @@ const ShowCase = () => {
 )
 }
 
-export default ShowCase
+export default Showcase
